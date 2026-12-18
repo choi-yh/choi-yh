@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 238" width="1000" height="238" role="img" aria-labelledby="title">
-<title id="title">Younghyo Choi · Search and Recommendation</title>
+<title id="title">Younghyo Choi · Search Engineer</title>
 <defs>
   <linearGradient id="sky" x2="1" y2=".5"><stop stop-color="#08192d"/><stop offset=".55" stop-color="#112d49"/><stop offset="1" stop-color="#276f86"/></linearGradient>
   <radialGradient id="glow"><stop stop-color="#82ffe2" stop-opacity=".6"/><stop offset="1" stop-color="#70eae4" stop-opacity="0"/></radialGradient>
@@ -30,7 +30,7 @@
   </g>
   <g font-family="Arial, Helvetica, sans-serif">
     <text x="50" y="104" font-size="62" font-weight="700" letter-spacing="-2.5" fill="#fbfcff">Younghyo Choi</text>
-    <text x="53" y="150" font-size="26" letter-spacing=".4" fill="#96f2db">Search &amp; Recommendation</text>
+    <text x="53" y="150" font-size="26" letter-spacing=".4" fill="#96f2db">Search Engineer</text>
   </g>
 </g>
 </svg>
