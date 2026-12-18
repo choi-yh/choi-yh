@@ -1,19 +1,14 @@
-> golang 과 elk 시스템을 좋아하는 3년차 백엔드 엔지니어입니다.
+## Younghyo Choi
+
+놀유니버스에서 여행·여가 플랫폼 NOL의 검색·추천 서비스를 개발하는 백엔드 엔지니어입니다.
+
+이전에는 오더플러스와 Swit에서 검색 서비스를 개발했습니다.
+요즘은 자연어로 표현한 여행 조건을 검색 결과에 반영하고, 클릭과 예약 기록으로 추천 품질을 평가하는 일에 관심이 많습니다.
 
 ### Tech Stack
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Gin](https://img.shields.io/badge/gin-008ECF.svg?style=for-the-badge&logo=gin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
-![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch)
-![Logstash](https://img.shields.io/badge/logstash-005571?style=for-the-badge&logo=logstash)
-![ELK](https://img.shields.io/badge/elk-005571?style=for-the-badge&logo=Elastic)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
+- **Search** · Elasticsearch, OpenSearch, Qdrant
+- **Backend** · Go, Python, Node.js
+- **Data & ML** · Kafka, Databricks, MLflow
 
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Google Pub/Sub](https://img.shields.io/badge/googlepubsub-AECBFA.svg?style=for-the-badge&logo=googlepubsub&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-
+[기술 블로그](https://velog.io/@choi-yh) · [이메일](mailto:yhchoi0102@gmail.com)
